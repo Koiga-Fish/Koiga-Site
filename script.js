@@ -1,0 +1,1 @@
+console.log('Koiga site loaded');

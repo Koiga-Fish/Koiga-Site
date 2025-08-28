@@ -1,0 +1,9 @@
+body { margin:0; font-family:Arial, sans-serif; color:#222; background:#fafafa; }
+.hero { background:#000 url('assets/hero.jpg') center/cover; color:#fff; text-align:center; padding:100px 20px; }
+.hero h1 { font-size:3em; margin:0; }
+.btn { background:#d4af37; color:#fff; padding:10px 20px; text-decoration:none; border-radius:5px; }
+.shop, .about, .care, .contact { padding:50px 20px; max-width:1000px; margin:auto; }
+.shop h2, .about h2, .care h2, .contact h2 { text-align:center; margin-bottom:20px; }
+.products { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+.product { background:#fff; border:1px solid #eee; padding:15px; border-radius:8px; width:250px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+footer { text-align:center; padding:20px; background:#111; color:#ccc; }
